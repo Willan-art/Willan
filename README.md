@@ -1,2 +1,21 @@
-# Willan
-This is my first project on java 
+# Hi, I'm Willan Mwangi 
+
+## About Me
+- I'm currently learning programming using Java at Wegan Academy.
+- I'm interested in Web development, Android and data Analytics.
+- I'm looking to collaborate on basic beginner-friendly projects using Java language. 
+
+## Skills I'm Building
+- Git and GitHub
+- Javascript
+- HTML
+- CSS 
+
+## Current Projects
+- WIllan's Personal page  — This is my personal portfolio explaining myself 
+
+## How to Reach Me
+- Email: mwangiwillan@gmail.com
+- LinkedIn: www.linkedin.com/in/
+willan-mwangi-81386b266
+
