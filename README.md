@@ -1,21 +1,52 @@
-# Hi, I'm Willan Mwangi 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Site</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 50px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 {
+            border-bottom: 2px solid #0366d6;
+            padding-bottom: 10px;
+        }
+        a {
+            color: #0366d6;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome! I'm [Your Name]</h1>
 
-## About Me
-- I'm currently learning programming using Java at Wegan Academy.
-- I'm interested in Web development, Android and data Analytics.
-- I'm looking to collaborate on basic beginner-friendly projects using Java language. 
+    <div class="section">
+        <h2>About Me</h2>
+        <p>I'm a student currently learning Programming.
+           I'm interested in software development.</p>
+    </div>
 
-## Skills I'm Building
-- Git and GitHub
-- Javascript
-- HTML
-- CSS 
+    <div class="section">
+        <h2>What I'm Learning</h2>
+        <ul>
+            <li>Git and GitHub</li>
+            <li>JavaScript and python </li>
+        </ul>
+    </div>
 
-## Current Projects
-- WIllan's Personal page  — This is my personal portfolio explaining myself 
-
-## How to Reach Me
-- Email: mwangiwillan@gmail.com
-- LinkedIn: www.linkedin.com/in/
-willan-mwangi-81386b266
-
+    <div class="section">
+        <h2>Links</h2>
+        <ul>
+            <li><a href="https://github.com/Willanwaish">My GitHub Profile</a></li>
+        </ul>
+    </div>
+</body>
+</html>
