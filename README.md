@@ -45,7 +45,7 @@
     <div class="section">
         <h2>Links</h2>
         <ul>
-            <li><a href="https://github.com/Willanwaish">My GitHub Profile</a></li>
+            <li><a href="https://github.com/WillanWaish">My GitHub Profile</a></li>
         </ul>
     </div>
 </body>
